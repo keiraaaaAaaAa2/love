@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You 💗</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .page2-img {
+  width: 250px; 
+  max-width: 80%;
+  border-radius: 20px;
+  margin: 30px auto;
+  display: block;
+  box-shadow: 0 10px 25px rgba(255, 182, 193, 0.5);
+  body {
+  background: linear-gradient(#ffe4ef, #ffd1dc);
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+  .floating span {
+  position: fixed;
+  font-size: 24px;
+  animation: float 6s infinite ease-in-out;
+  opacity: 0.8;
+}
+
+.floating span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.floating span:nth-child(2) { left: 30%; animation-delay: 1s; }
+.floating span:nth-child(3) { left: 50%; animation-delay: 2s; }
+.floating span:nth-child(4) { left: 70%; animation-delay: 3s; }
+.floating span:nth-child(5) { left: 85%; animation-delay: 4s; }
+.floating span:nth-child(6) { left: 95%; animation-delay: 5s; }
+
+@keyframes float {
+  0% { top: 100%; }
+  100% { top: -10%; }
+}
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.yes-btn {
+  background-color: #ff69b4;
+  color: white;
+}
+
+.no-btn {
+  background-color: #ffd1dc;
+}
+.letter {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  max-width: 90%;
+  margin: 20px auto;
+  box-shadow: 0 10px 25px rgba(255, 182, 193, 0.4);
+  font-size: 16px;
+  line-height: 1.6;
+}
+h2 {
+  margin-top: 30px;
+  font-size: 22px;
+  color: #ff69b4;
+}
+#no-text {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #ff1493;
+}
+h1, h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 36px;
+  color: #ff69b4;
+}
+.letter p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+}
+  </style>
+</head>
+<body>
+<div class="floating">
+  <span>💗</span>
+  <span>🧁</span>
+  <span>🎀</span>
+  <span>💗</span>
+  <span>🧁</span>
+  <span>🎀</span>
+</div>
+  <h1 style="font-family:'Great Vibes', cursive; font-size:36px; color:#ff69b4;">
+One last thing,
+</h1>
+<div class="letter">
+  <p style="
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+  ">
+    I just want to tell you that being with you makes it feel like I found my purpose in life. 
+    Baby I am nothing without you. I know I get mad and irritated a lot and you have to go through 
+    so much for me but not once have you complained about any of it and I don't know who else would 
+    do that for me. I am so grateful for you and I wouldn't have it any other way. I'm so happy to be 
+    able to live this life with you and i could never ask for more. I love you with all my heart my 
+    little cupcake and I always will. 💗💗💗
+  </p>
+</div>
+
+  <img src="page2.jpg" class="page2-img">
+
+  <h2 style="font-family:'Great Vibes', cursive; font-size:42px; color:#ff69b4;">
+My Love, will you be my forever Valentine?
+</h2>
+  <div class="buttons">
+  <button class="yes-btn" onclick="yesClicked()">YES 💖</button>
+  <button class="no-btn" onclick="noClicked()">NO 😐</button>
+</div>
+
+<p id="no-text"></p>
+<script>
+let noCount = 0;
+
+function noClicked() {
+  const text = document.getElementById("no-text");
+  const noBtn = document.querySelector(".no-btn");
+
+  noCount++;
+
+  if (noCount === 1) {
+    text.innerText = "Wrong answer 😡";
+  } else if (noCount === 2) {
+    text.innerText = "Make your decision wisely 😈";
+  } else {
+    noBtn.style.position = "absolute";
+    noBtn.style.left = Math.random() * 80 + "%";
+    noBtn.style.top = Math.random() * 80 + "%";
+  }
+}
+
+function yesClicked() {
+  alert("YAYYYY 💗💗 I LOVE YOU FOREVER!!!");
+}
+</script>
+
+</body>
+</html>
